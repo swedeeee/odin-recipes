@@ -1,0 +1,89 @@
+
+html, body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+a {
+    text-decoration: none;
+    padding: 15px;
+    margin: 0px 15px;
+    background-color: orangered;
+    border-radius: 10px;
+    color: black;
+    font-size: 20px;
+    
+}
+
+h4 {
+    margin-bottom: 20px;
+}
+
+
+p {
+    margin: 0 5px;
+    padding: 10px;
+}
+
+
+a:hover {
+    cursor: pointer;
+}
+
+
+.main-menu {
+    margin: 0 auto;
+    text-align: center;
+    padding: 10px;
+}
+
+.ingredients-title {
+    background-color: orange;
+    padding: 10px;
+    font-size: 22px;
+}
+
+.ingredients {
+    font-size: 18px;
+}
+
+.steps-title {
+    background-color: orange;
+    padding: 10px;
+    font-size: 22px;
+}
+
+.steps {
+    font-size: 18px;
+}
+
+span  {
+    background-color: orange;
+    padding: 10px 30px;
+    border-radius: 10px;
+    margin: 0 15px;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 45px;
+}
+
+.back {
+    background-color: orangered;
+    display: block;
+    margin: 0 auto;
+    width: fit-content;
+}
